@@ -104,7 +104,7 @@ cmd_how_are_you any 11
 cmd_how_are_you morning 8
 cmd_how_are_you day 8
 cmd_how_are_you night 9
-cmd_love_you any 15
+cmd_love_you any 19
 cmd_love_you morning 9
 cmd_love_you day 9
 cmd_love_you night 13
@@ -201,7 +201,7 @@ cmd_louder any 8
 cmd_quieter any 8
 cmd_battery any 10
 cmd_quiet_hour any 10
-cmd_quiet_off any 8
+cmd_quiet_off any 7
 place_home any 9
 place_home morning 6
 place_home day 7
@@ -619,7 +619,7 @@ toxic_hello any 15
 toxic_hello morning 2
 toxic_hello day 2
 toxic_hello night 2
-toxic_love_you any 16
+toxic_love_you any 17
 toxic_love_you morning 1
 toxic_love_you day 1
 toxic_love_you night 2
@@ -640,7 +640,7 @@ sweet_hello any 14
 sweet_hello morning 2
 sweet_hello day 1
 sweet_hello night 2
-sweet_love_you any 15
+sweet_love_you any 17
 sweet_love_you night 2
 sweet_idle any 16
 sweet_idle morning 1
@@ -657,3 +657,9 @@ battery_last_words any 8
 battery_saved any 12
 charging any 20
 unplugged any 15
+status_sweet any 8
+status_ok any 8
+status_toxic any 8
+mute_on any 6
+mute_off any 6
+powering_off any 7
