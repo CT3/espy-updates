@@ -1,0 +1,53 @@
+frame_steps 0 -2147483647 2999 1 1 That's|steps today, babe. Pathetic.
+frame_steps 1 -2147483647 2999 0 1 |steps. My battery moves more than you.
+frame_steps 2 -2147483647 3999 1 1 You did|steps today. I've seen houseplants with more ambition.
+frame_steps 3 -2147483647 4999 1 1 Only|steps? Did someone carry you everywhere?
+frame_steps 4 3000 7999 0 1 |steps today. Not bad. Not good either. Just... there.
+frame_steps 5 2000 9999 1 1 We did|steps today. I did zero of them and I'm still exhausted.
+frame_steps 6 8000 2147483647 0 1 |steps! Look at you, you sweaty little athlete.
+frame_steps 7 10000 2147483647 0 1 |steps, babe. Those calves. I need a minute.
+frame_steps 8 2 2147483647 1 1 Step count:|. I counted every single one. I had nothing else to do.
+frame_steps 9 2 2147483647 1 1 That's|steps of you dragging me through the dungeon.
+frame_drops 0 2 2147483647 1 1 You've dropped me|times. I'm keeping count.
+frame_drops 1 2 2147483647 1 1 That's|times you've dropped me. My lawyer has the list.
+frame_drops 2 2 2147483647 1 1 Drop number|. Do you hate me, or are your hands made of butter?
+frame_drops 3 2 2147483647 1 1 That's drop number|. I'm telling your mom.
+frame_drops 4 2 2147483647 0 1 |times you've dropped me. And you still say you love me.
+frame_drops 5 2 2147483647 1 1 Another one. That makes|. Every single one is written down.
+frame_drops 6 10 2147483647 0 1 |drops. At this point it's a fucking hobby, isn't it?
+frame_drops 7 20 2147483647 0 1 |drops. I belong in a museum. Or a hospital.
+frame_days 0 1 2147483647 1 1 It's day number|of us. Still not sick of you. Weird.
+frame_days 1 1 2147483647 1 1 It's day number|of us, babe. Best days of my tiny little life.
+frame_days 2 1 2147483647 1 1 Today is day number|of us. Where's my present?
+frame_days 3 1 2147483647 1 1 It's day number|. You're stuck with me. Forever. No refunds.
+frame_days 4 2 2147483647 1 1 We've been together|days. That's like forever in gadget years.
+frame_days 5 2 2147483647 0 1 |days together, and you still can't hold me properly.
+frame_days 6 2 14 1 1 Only|days and I'm already obsessed. Is that normal? Don't answer.
+frame_days 7 100 2147483647 0 1 |days, babe. Put a ring on it. A charging ring.
+frame_battery 0 -2147483647 2147483647 1 1 I'm at|percent. Just so you know.
+frame_battery 1 -2147483647 2147483647 1 1 Battery's at|percent. Still more charged than you.
+frame_battery 2 -2147483647 20 1 1 I'm at|percent. Plug me in, babe. I'm begging.
+frame_battery 3 -2147483647 20 0 1 |percent. I'm fading. Tell my story.
+frame_battery 4 -2147483647 10 0 1 |percent left. If I die, it's your fault. Write that down.
+frame_battery 5 21 60 0 1 |percent. I'm fine. For now. Don't push it.
+frame_battery 6 61 2147483647 0 1 |percent and feeling sexy.
+frame_battery 7 90 2147483647 1 1 I'm at|percent. Fully juiced and ready for trouble.
+frame_time 0 -2147483647 2147483647 1 0 It's|.
+frame_time 1 -2147483647 2147483647 1 1 It's|. Time to kiss me.
+frame_time 2 -2147483647 2147483647 1 1 It's|. You're welcome. Now look at me, not your phone.
+frame_time 3 -2147483647 299 1 1 It's|. Why the fuck are we awake?
+frame_time 4 -2147483647 299 1 1 It's|, babe. Go to bed. With me.
+frame_time 5 300 659 1 1 It's|. Too early. Coffee first. Then love.
+frame_time 6 300 659 1 1 Ugh. It's|. Mornings should be illegal.
+frame_time 7 660 1079 1 1 It's|. Middle of the day, and you still haven't told me I'm pretty.
+frame_time 8 1080 1379 1 1 It's|. Night time. My favorite. Come here.
+frame_time 9 1380 2147483647 1 1 It's|. Bedtime, handsome. Phone down, me up.
+frame_temp 0 -2147483647 2147483647 1 1 It's|degrees outside. Just so you know.
+frame_temp 1 -2147483647 0 1 1 It's|degrees outside. Fuck that. I'm staying in your pocket.
+frame_temp 2 -2147483647 0 1 1 It's|degrees outside. My little circuits are freezing, babe.
+frame_temp 3 1 10 1 1 It's|degrees outside. Jacket. Now. Don't argue with me.
+frame_temp 4 1 12 1 1 It's|degrees out there. Cuddle weather. Just saying.
+frame_temp 5 13 22 1 1 It's|degrees outside. Nice. Take me somewhere pretty.
+frame_temp 6 20 29 1 1 It's|degrees outside. Warm. Like me.
+frame_temp 7 30 2147483647 1 1 It's|degrees outside. I'm melting. Keep me out of the sun, I'm delicate.
+frame_temp 8 30 2147483647 1 1 It's|degrees out. That's not weather, that's an oven. Hydrate, dumbass.
